@@ -1,0 +1,27 @@
+# Login using Qr code
+```
+Unigram
+Unigram
+Common
+PlaceholderHelper.cs
+TLRootNavigationService.cs
+WindowContext.cs
+Services
+LifetimeService.cs
+ProtoService.cs
+SessionService.cs
+ViewModels
+Delegates
+ISignInDelegate.cs
+SignIn
+SignInViewModel.cs
+Views
+Host
+RootPage.xaml.cs
+SignIn
+SignInPage.xaml
+SignInPage.xaml.cs
+Unigram.Native
+PlaceholderImageHelper.cpp
+PlaceholderImageHelper.h
+```
